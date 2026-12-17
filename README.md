@@ -2,7 +2,7 @@
 
 Cosmic Palette is an Astronomy Club project that introduces stellar astrophysics and scientific Python through the construction and analysis of Hertzsprung-Russell (H-R) diagrams. The project uses real stellar data from SIMBAD to study parallax, distance, temperature, luminosity, colour, spectral classification, stellar radiation, and stellar populations.
 
-**Mode:** Online + Offline | **Mentees:** 10 to 12
+**Mode:** Offline | **Mentees:** 12
 
 ---
 
