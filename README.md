@@ -48,17 +48,19 @@ Cosmic Palette takes students from Python basics to a complete, data-driven stud
 ## Repository Structure
 
 ```text
-Cosmic-Pallete/
+Cosmic-Palette/
 ├── README.md
+├── .gitignore
+├── requirements.txt
 ├── notebooks/
-│   ├── 1. Python_for_Beginners_Simple_Guide.ipynb
-│   ├── 2.AstroPython_Compact_Assignment.ipynb
-│   ├── 3. AstroPandas_New_Compact_Assignment.ipynb
-│   ├── 4. Matplotlib_for_beginners.ipynb
-│   ├── 5. AstroPlot_Compact_Assignment.ipynb
-│   ├── 6. Narrowband_Lab_Visual_Explainer.ipynb
-│   ├── 7. HR_Diagram_from_SIMBAD_Cosmic_Palette_.ipynb
-│   └── (bonus) stellar_population_simbad_extended_results.ipynb
+│   ├── 01_python_for_beginners_simple_guide.ipynb
+│   ├── 02_astropython_compact_assignment.ipynb
+│   ├── 03_astropandas_new_compact_assignment.ipynb
+│   ├── 04_matplotlib_for_beginners.ipynb
+│   ├── 05_astroplot_compact_assignment.ipynb
+│   ├── 06_narrowband_lab_visual_explainer.ipynb
+│   ├── 07_hr_diagram_from_simbad_cosmic_palette.ipynb
+│   └── 08_bonus_stellar_population_simbad_extended_results.ipynb
 ├── Submissions/
 │   ├── Deepanshu_260326/
 │   ├── Dev_260109/
@@ -75,21 +77,21 @@ Cosmic-Pallete/
 ├── results/
 │   ├── 3d_interactive/
 │   │   └── hr_3d_interactive.html
-│   ├── Plots and Images/
-│   └── Used Catalouges/
+│   ├── plots_and_images/
+│   └── used_catalogues/
 ├── report/
-│   └── Cosmic_Palette_Doc.pdf
+│   └── cosmic_palette_doc.pdf
 ├── slides/
-│   ├── 1. Light_HR_Diagram_HackMD_Interactive_Slides_Images.md
-│   ├── 2. astrophysics_emission_lines_hackmd_visual_edition.md
-│   ├── 3. astronomical_data_science_simbad_adql_hackmd.md
-│   ├── 4. scientific_data_cleaning_astronomy_hackmd.md
-│   └── 5. Stellar_Populations_and_Observational_Astronomy_HackMD.md
+│   ├── 01_light_hr_diagram_hackmd_interactive_slides_images.md
+│   ├── 02_astrophysics_emission_lines_hackmd_visual_edition.md
+│   ├── 03_astronomical_data_science_simbad_adql_hackmd.md
+│   ├── 04_scientific_data_cleaning_astronomy_hackmd.md
+│   └── 05_stellar_populations_and_observational_astronomy_hackmd.md
 └── quizzes/
-    └── Cosmic Pallete Quiz 1.pdf
+    └── cosmic_palette_quiz_1.pdf
 ```
 
-The repository does not currently contain a `requirements.txt`, data directory, or Python scripts directory. Data used and produced by the notebooks is stored in the `Submissions/` and `results/` folders.
+The repository does not contain a data directory or Python scripts directory. Python dependencies are listed in `requirements.txt`. Data used and produced by the notebooks is stored in the `Submissions/` and `results/` folders.
 
 ---
 
@@ -115,8 +117,8 @@ Open the notebooks in Jupyter or upload them to Google Colab.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/guptashriom2006-create/Cosmic-Pallete.git
-cd Cosmic-Pallete
+git clone https://github.com/guptashriom2006-create/Cosmic-Palette.git
+cd Cosmic-Palette
 ```
 
 ### 2. Create a Virtual Environment
@@ -133,7 +135,7 @@ Activate it:
 ### 3. Install the Libraries
 
 ```bash
-pip install numpy pandas matplotlib scipy astropy astroquery jupyter
+pip install -r requirements.txt
 ```
 
 ### 4. Run the Notebooks
@@ -149,11 +151,11 @@ Open a notebook from the `notebooks/` directory. Google Colab can also be used w
 ## Results
 
 - **Interactive 3D plot:** [`results/3d_interactive/hr_3d_interactive.html`](results/3d_interactive/hr_3d_interactive.html)
-- **Plots and images:** [`results/Plots and Images/`](results/Plots%20and%20Images/)
-- **Catalogue files:** [`results/Used Catalouges/`](results/Used%20Catalouges/)
-- **Project document:** [`report/Cosmic_Palette_Doc.pdf`](report/Cosmic_Palette_Doc.pdf)
+- **Plots and images:** [`results/plots_and_images/`](results/plots_and_images/)
+- **Catalogue files:** [`results/used_catalogues/`](results/used_catalogues/)
+- **Project document:** [`report/cosmic_palette_doc.pdf`](report/cosmic_palette_doc.pdf)
 - **Session slides:** [`slides/`](slides/)
-- **Quiz:** [`quizzes/Cosmic Pallete Quiz 1.pdf`](quizzes/Cosmic%20Pallete%20Quiz%201.pdf)
+- **Quiz:** [`quizzes/cosmic_palette_quiz_1.pdf`](quizzes/cosmic_palette_quiz_1.pdf)
 
 ---
 
@@ -179,8 +181,8 @@ Each mentee should submit work inside their existing folder under `Submissions/`
 2. Clone the fork:
 
 ```bash
-git clone https://github.com/YourUsername/Cosmic-Pallete.git
-cd Cosmic-Pallete
+git clone https://github.com/YourUsername/Cosmic-Palette.git
+cd Cosmic-Palette
 ```
 
 ### 2. Add Your Work
@@ -203,4 +205,4 @@ git push origin main
 
 ### 4. Open a Pull Request
 
-Open a pull request from your fork to `guptashriom2006-create/Cosmic-Pallete` and include a short description of the files submitted.
+Open a pull request from your fork to `guptashriom2006-create/Cosmic-Palette` and include a short description of the files submitted.
